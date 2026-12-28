@@ -1,10 +1,11 @@
 import { Outlet } from 'react-router'
+import Navbar from '../components/Navbar'
 
 export default function ClienteLayout() {
   return (
-    <div className="min-h-screen">
-      <header className="p-4 font-bold">HAPPYLAND</header>
-      <main className="p-4">
+    <div className="flex min-h-screen flex-col bg-white font-sans">
+      <Navbar />
+      <main className="flex flex-1 flex-col">
         <Outlet />
       </main>
     </div>

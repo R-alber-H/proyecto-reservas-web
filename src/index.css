@@ -1,1 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Nunito:wght@400;600;700;800&display=swap');
 @import "tailwindcss";
+
+@theme {
+  --font-sans: 'Nunito', sans-serif;
+  --font-script: 'Dancing Script', cursive;
+  --color-primary: #0a1b4d;
+  --color-accent: #0645ad;
+}
