@@ -7,3 +7,6 @@
   --color-primary: #0a1b4d;
   --color-accent: #0645ad;
 }
+html {
+  scrollbar-gutter: stable;
+}
