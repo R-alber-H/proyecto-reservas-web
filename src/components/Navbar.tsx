@@ -4,7 +4,7 @@ const enlaces = [
   { to: '/', texto: 'Inicio' },
   { to: '/paquetes', texto: 'Paquetes' },
   { to: '/tematicas', texto: 'Temáticas' },
-  { to: '/mis-reservas', texto: 'Mis reservas' },
+  { to: '/nosotros', texto: 'Nosotros' },
 ]
 
 export default function Navbar() {

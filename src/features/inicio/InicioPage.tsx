@@ -1,10 +1,9 @@
-import NubesColgantes from './components/NubesColgantes'
+
 import PaqueteDestacado from './components/PaqueteDestacado'
 
 export default function InicioPage() {
   return (
     <section className="relative grid flex-1 items-center gap-8 px-8 pt-24 lg:grid-cols-[1fr_1.1fr_1fr] lg:px-16 xl:px-24">
-      <NubesColgantes />
 
       <div>
         <p className="text-sm font-bold uppercase tracking-widest text-accent">
